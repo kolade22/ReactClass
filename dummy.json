@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "username": "kola",
+      "email": "awoleyekolade54@gmail.com",
+      "password": "Kolade@23",
+      "id": "NBVV33mMLuI"
+    },
+    {
+      "username": "kolade",
+      "email": "hotmess676@gmail.com",
+      "password": "Kolade@34",
+      "id": "-X63sMVjqDU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
